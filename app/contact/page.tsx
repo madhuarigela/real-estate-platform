@@ -1,0 +1,5 @@
+import type {Metadata} from "next";
+import {Mail,MapPin} from "lucide-react";
+import Enquiry from "@/components/enquiry";
+export const metadata:Metadata={title:"Contact"};
+export default function Contact(){return <><section className="wrap page-intro"><span className="kicker">— LET'S CONNECT</span><h1>Make your next <em>move.</em></h1><p>Have a question or a space in mind? Start a conversation.</p></section><section className="wrap contact"><div><h2>Great places start<br/>with a <em>conversation.</em></h2><p>Use the form to compose an email. You'll review and send it through your email application.</p><div className="contact-method"><Mail size={20}/><span>EMAIL (PLACEHOLDER)<br/><a href="mailto:hello@example.com">hello@example.com</a></span></div><div className="contact-method"><MapPin size={20}/><span>DEMO REGIONS<br/>Hyderabad & Visakhapatnam, India</span></div></div><div className="contact-panel"><span className="kicker">DROP US A NOTE</span><h3>Tell us about your dream home.</h3><Enquiry/></div></section></>}

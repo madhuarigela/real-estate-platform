@@ -1,0 +1,5 @@
+import type {Metadata} from "next";
+import Link from "next/link";
+import {ArrowUpRight} from "lucide-react";
+export const metadata:Metadata={title:"Our story"};
+export default function About(){return <><section className="wrap page-intro"><span className="kicker">— OUR STORY</span><h1>Beyond the <em>ordinary.</em></h1><p>The spaces we choose shape the lives we live.</p></section><section className="wrap about"><img src="https://images.unsplash.com/photo-1600566753051-f0b89df2dd90?auto=format&fit=crop&w=1400&q=85" alt="Contemporary interior"/><div><span className="kicker">— WHO WE ARE</span><h2>We believe in<br/><em>more than walls.</em></h2><p>Aurelia Estates is a fictional concept brand for a design-led real estate website. This preview demonstrates clear presentation, curated visuals and a simple journey from discovery to enquiry.</p><p>Once genuine property inventory and business contact details are available, the site can be connected to production services.</p><Link className="text-link" href="/contact">Let's connect <ArrowUpRight size={17}/></Link></div></section></>}

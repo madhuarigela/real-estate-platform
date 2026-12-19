@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <section className="wrap page-intro" style={{minHeight:"65vh"}}><span className="kicker">404 · PAGE NOT FOUND</span><h1>Nothing here, <em>yet.</em></h1><p>Let's get you back to the spaces worth exploring.</p><Link href="/properties" className="btn dark">Explore properties</Link></section>}

@@ -1,0 +1,5 @@
+"use client";
+import {useState} from "react";
+import {useRouter} from "next/navigation";
+import {Search,MapPin,House,ArrowRight} from "lucide-react";
+export default function SearchBar(){const [city,setCity]=useState("");const [type,setType]=useState("");const router=useRouter();return <form className="searchbar" onSubmit={e=>{e.preventDefault();const query=new URLSearchParams();if(city)query.set("city",city);if(type)query.set("type",type);router.push("/properties"+(query.size?"?"+query:""))}}><label><MapPin size={19}/><span><small>LOCATION</small><select value={city} onChange={e=>setCity(e.target.value)}><option value="">All locations</option><option>Hyderabad</option><option>Visakhapatnam</option></select></span></label><label><House size={19}/><span><small>PROPERTY TYPE</small><select value={type} onChange={e=>setType(e.target.value)}><option value="">All properties</option><option>Villa</option><option>Apartment</option><option>Penthouse</option><option>Independent House</option></select></span></label><button type="submit"><Search size={18}/> Find your home <ArrowRight size={16}/></button></form>}

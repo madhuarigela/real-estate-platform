@@ -1,0 +1,4 @@
+import Link from "next/link";
+import {ArrowUpRight,BedDouble,Bath,Maximize,MapPin} from "lucide-react";
+import {money,type Property} from "@/lib/properties";
+export default function PropertyCard({p}:{p:Property}){return <Link className="property" href={"/properties/"+p.slug}><div className="property-photo"><img loading="lazy" src={p.image} alt={"Illustrative photo for "+p.name}/>{p.badge&&<span className="tag">{p.badge}</span>}<span className="corner"><ArrowUpRight size={20}/></span></div><div className="property-meta"><span><MapPin size={14}/>{p.location}, {p.city}</span><div className="property-title"><h3>{p.name}</h3><strong>{money(p.price)}</strong></div><div className="specs"><span><BedDouble size={15}/>{p.beds} beds</span><span><Bath size={15}/>{p.baths} baths</span><span><Maximize size={15}/>{p.area.toLocaleString("en-IN")} sqft</span></div></div></Link>}
